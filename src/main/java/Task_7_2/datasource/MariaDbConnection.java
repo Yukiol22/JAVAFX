@@ -11,7 +11,7 @@ public class MariaDbConnection {
 
     public static Connection getConnection() {
         if (conn==null) {
-            // connect if necessary
+
             try {
                 conn = DriverManager.getConnection(
                         "jdbc:mariadb://localhost:3306/company?user=appuser&password=password");
